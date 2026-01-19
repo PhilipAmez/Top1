@@ -10,8 +10,10 @@
 body{font-family:Poppins,sans-serif;margin:0;background:#f4f7f6;color:#333}
 header{background:#0b1c2d;padding:0 2rem;height:80px;display:flex;align-items:center;position:sticky;top:0;z-index:1000;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
 footer{background:#0b1c2d;color:#fff;padding:2rem;text-align:center}
+header{background:#0b1c2d;padding:0 2rem;height:80px;display:flex;align-items:center;position:sticky;top:0;z-index:1000;box-shadow:0 4px 12px rgba(0,0,0,0.1);}
 nav{display:flex;justify-content:space-between;align-items:center}
 nav img{height:45px}
+
 nav ul{display:flex;gap:1.5rem;list-style:none}
 nav a{color:#fff;text-decoration:none;font-weight:500;transition:color 0.3s}
 nav a:hover{color:#f5b400}
@@ -19,6 +21,18 @@ nav a:hover{color:#f5b400}
 .page-header h1{font-size:3rem;margin:0;text-shadow:0 2px 10px rgba(0,0,0,0.3)}
 section{padding:5rem 2rem;max-width:1200px;margin:auto}
 .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem}
+footer{background:#0b1c2d;color:#fff;padding:3rem 2rem}
+.footer-container{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem}
+.footer-col{display:flex;flex-direction:column}
+.footer-col h3{font-size:1.2rem;margin-bottom:1rem;color:#fff}
+.footer-col a{color:#ddd;text-decoration:none;margin-bottom:0.5rem;transition:color 0.3s}
+.footer-col a:hover{color:#f5b400}
+.social-links{display:flex;gap:1rem;margin-top:1rem}
+.social-links a{color:#fff;font-size:1.2rem;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;transition:transform 0.3s}
+.social-links a:hover{transform:translateY(-3px)}
+.footer-bottom{text-align:center;padding-top:2rem;border-top:1px solid #333;margin-top:2rem}
+.footer-bottom p{font-size:0.9rem;color:#ccc}
+
 .card{background:#fff;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.05);transition:all 0.3s;overflow:hidden}
 .card:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(0,0,0,0.1)}
 .card-img{height:200px;background-size:cover;background-position:center}
