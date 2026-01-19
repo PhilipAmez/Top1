@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | TOP1 Security</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body{font-family:Poppins,sans-serif;margin:0;background:#f4f7f6;color:#333}
+header{background:#0b1c2d;color:#fff;padding:2rem;text-align:center}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav img{height:45px}
+nav ul{display:flex;gap:1.5rem;list-style:none}
+nav a{color:#fff;text-decoration:none;font-weight:500;transition:color 0.3s}
+nav a:hover{color:#f5b400}
+.page-header{background
+.form-container{background:#fff;padding:3rem;border-radius:12px;box-shadow:0 15px 30px rgba(0,0,0,0.05)}
+h2{text-align:center;color:#0b1c2d;margin-bottom:2rem;font-size:2rem;margin-top:0}
+form{display:grid;gap:1.5rem}
+input,textarea{padding:1rem;border-radius:8px;border:1px solid #ddd;background:#f9f9f9;font-family:inherit;transition:all 0.3s}
+input:focus,textarea:focus{border-color:#f5b400;background:#fff;outline:none;box-shadow:0 0 0 4px rgba(245,180,0,0.1)}
+button{background:#f5b400;border:none;padding:1rem;font-weight:700;border-radius:8px;cursor:pointer;transition:all 0.3s;color:#0b1c2d;text-transform:uppercase;letter-spacing:1px}
+button:hover{background:#0b1c2d;color:#fff;transform:translateY(-2px);box-shadow:0 5px 15px rgba(11,28,45,0.3)}
+.active{color:#f5b400;}
+.menu-toggle{display:none;font-size:1.5rem;cursor:pointer}
+@media(max-width:768px){.menu-toggle{display:block}nav ul{flex-direction:column;align-items:center;width:100%;position:absolute;top:100%;left:0;background:#0b1c2d;padding:1rem 0;z-index:100;max-height:0;overflow:hidden;transition:max-height .3s ease-in-out}nav ul.active{max-height:300px}section{padding:2rem 1rem}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<img src="logo-top1.png" alt="TOP1 Logo">
+<div class="menu-toggle" id="mobile-menu" style="color:white"><i class="fa-solid fa-bars"></i></div>
+<ul>
+<li><a href="index.html">Home</a></li>u
+<li><a href="services.html">Services</a></li>
+<li><a href="recruitment.html">Recruitment</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<div class="page-header">
+  <h1>Get In Touch</h1>
+</div>
+<section>
+<div class="form-container">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</section>
+<footer><p>&copy; 2026 TOP1 Security Services</p></footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const currentPage = window.location.pathname.split('/').pop();
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {if (link.getAttribute('href') === currentPage || (currentPage === 'index.html' && link.getAttribute('href') === 'index.html')) {link.classList.add('active');}});
+});
+document.getElementById('mobile-menu').addEventListener('click',function(){
+    document.querySelector('nav ul').classList.toggle('active');
+    const icon = this.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+});
+</script>
+</body>
+</html>
